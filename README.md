@@ -2,6 +2,8 @@
 
 Учебный инструмент к занятию 6 курса «ИИ в тестировании».
 
+> **In English.** AI triage for failed automated tests. It reads JUnit XML or Allure results, adds the test code and the API contract, asks an LLM for the cause of each failure, groups failures into incidents and drafts bug reports. Works with any OpenAI-compatible model, including local ones.
+
 Автотесты отвечают на вопрос **«что упало»**. Этот инструмент добавляет ответ
 **«почему упало и что с этим делать»**: прогоняет тесты против живого API
 [BookShelf](https://qahacking.up.railway.app), берёт отчёт прогона и с помощью
@@ -286,3 +288,18 @@ LLM_MODEL=<путь или имя модели>
   endpoint. По умолчанию DeepSeek (`deepseek-v4-flash` / `deepseek-v4-pro` для
   `--escalate`); пресеты OpenAI / OpenRouter / Ollama / LM Studio — в `.env.example`.
 - **Ключ.** `.env` в `.gitignore`; ключ DeepSeek в репозиторий не попадает.
+
+---
+
+## Другие инструменты для QA
+
+- [qa_kit](https://github.com/yugoru/qa_kit) - локальный тренажёр в Docker: REST, GraphQL, gRPC, SOAP, Kafka, PostgreSQL
+- [qa-agent-harness](https://github.com/yugoru/qa-agent-harness) - готовая обвязка AI-агентов для репозитория автотестов
+- [qaguru-ai-autotests-template](https://github.com/yugoru/qaguru-ai-autotests-template) - шаблон автотестов UI + API для работы с AI-агентом
+- [qa-ai-lab](https://github.com/yugoru/qa-ai-lab) - локальная LLM и генераторы тест-кейсов
+- [QA_RAG_Studio](https://github.com/yugoru/QA_RAG_Studio) - учебный RAG: ассистент по вашим документам
+- [allure-styleguide-ru](https://github.com/yugoru/allure-styleguide-ru) - стайлгайд и линтер Allure-отчётов на русском
+- [QA_Postman_Utils](https://github.com/yugoru/QA_Postman_Utils) - Postman-скрипты: ИНН, СНИЛС, карты, счета
+
+Автор: [Юлия Горшкова](https://github.com/yugoru), [GradeBuilder S.L.](https://gradebuilder.eu/en/).
+
